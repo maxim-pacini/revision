@@ -1,0 +1,23 @@
+body{
+    font-family: 'Montserrat', sans-serif;
+}
+button{
+    font-family: 'Montserrat', sans-serif;
+    font-weight: bold;
+    min-width: 120px;
+    padding: 7px;
+    border-radius: 5px;
+    border: 1px solid grey;
+}
+button:hover{
+    border: 1px solid black;
+    background-color: rgb(255, 250, 250);
+}
+
+
+
+/* style par Jquery */
+.darkmode{
+    color: white;
+    background-color: #212121;
+}
